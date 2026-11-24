@@ -1,10 +1,8 @@
-import products from '../data/products.json';
-
 import ProductCard from '../components/ProductCard';
 
 import '../styles/products.css';
 
-function ProductList({ onViewDetails }) {
+function ProductList({ products, onViewDetails }) {
   return (
     <section className="products-page">
       <h2>Catálogo de productos</h2>

@@ -1,23 +1,35 @@
+import '../styles/header.css';
 
-import "../styles/header.css";
-
-function Header({ onNavigate }) {
+function Header({ onNavigate, currentPage }) {
   return (
     <header>
       <h1>PawStore</h1>
 
       <nav>
-        <button onClick={() => onNavigate("home")}>
+        <button
+          className={currentPage === 'home' ? 'active' : ''}
+          onClick={() => onNavigate('home')}
+        >
           Inicio
         </button>
 
-        <button onClick={() => onNavigate("products")}>
+        <button
+          className={
+            currentPage === 'products' || currentPage === 'detail'
+              ? 'active'
+              : ''
+          }
+          onClick={() => onNavigate('products')}
+        >
           Productos
         </button>
 
-        <a href="#contacto">
+        <button
+          className={currentPage === 'contact' ? 'active' : ''}
+          onClick={() => onNavigate('contact')}
+        >
           Contacto
-        </a>
+        </button>
       </nav>
     </header>
   );

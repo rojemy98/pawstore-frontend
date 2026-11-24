@@ -3,47 +3,67 @@
 ================================= */
 
 header {
-    background-color: #254b3a;
-    color: white;
+  background-color: #254b3a;
+  color: white;
 
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 
-    padding: 20px 5%;
+  padding: 20px 5%;
 }
 
 /* STORE NAME */
 
 header h1 {
-    font-size: 28px;
-    font-weight: bold;
+  font-size: 28px;
+  font-weight: bold;
 }
 
 /* NAVIGATION */
 
 header nav {
-    display: flex;
-    align-items: center;
-    gap: 25px;
+  display: flex;
+  align-items: center;
+  gap: 25px;
 }
 
 /* NAVIGATION BUTTONS */
 
 header nav button,
 header nav a {
-    background: none;
-    border: none;
+  background: none;
+  border: none;
 
-    color: white;
-    font-size: 16px;
-    font-family: inherit;
+  color: white;
+  font-size: 16px;
+  font-family: inherit;
 
-    cursor: pointer;
-    transition: color 0.2s ease;
+  cursor: pointer;
+  transition: color 0.2s ease;
 }
 
 header nav button:hover,
 header nav a:hover {
-    color: #b9d8c4;
+  color: #b9d8c4;
+}
+
+header nav button.active {
+  color: #ffffff;
+  background-color: #5b8065;
+  font-weight: 600;
+  border-radius: 25px;
+  padding: 10px 20px;
+  transition: all 0.3s ease;
+}
+
+header nav button {
+  border-radius: 25px;
+  padding: 10px 20px;
+  transition: all 0.3s ease;
+}
+
+header nav button:hover {
+  background-color: #e8f0e9;
+  color: #3f6048;
 }

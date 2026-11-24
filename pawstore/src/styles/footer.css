@@ -3,31 +3,31 @@
 ================================= */
 
 footer {
-    background-color: #254b3a;
-    color: white;
+  background-color: #254b3a;
+  color: white;
 
-    padding: 25px 5%;
+  padding: 25px 5%;
 
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
 
-    text-align: center;
+  text-align: center;
 }
 
 /* SOCIAL LINKS */
 
 footer div {
-    display: flex;
-    gap: 20px;
+  display: flex;
+  gap: 20px;
 }
 
 footer a {
-    color: #d1e5d7;
-    transition: color 0.2s ease;
+  color: #d1e5d7;
+  transition: color 0.2s ease;
 }
 
 footer a:hover {
-    color: white;
+  color: white;
 }

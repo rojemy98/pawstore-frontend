@@ -1,4 +1,5 @@
 import '../styles/product-detail.css';
+import formatPrice from '../utils/formatPrice';
 
 function ProductDetail({ product, onNavigate }) {
   return (
@@ -7,7 +8,7 @@ function ProductDetail({ product, onNavigate }) {
 
       <h2>{product.nombre}</h2>
 
-      <p className="detail-price">₡{product.precio.toLocaleString('es-CR')}</p>
+      <p>{formatPrice(product.precio)}</p>
 
       <span className="detail-category">{product.categoria}</span>
 
